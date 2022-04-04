@@ -1,4 +1,4 @@
-# Contribuições de fim de 2020-03 (PullReq #2020-03):
+# fim de 2020-03 (PullReq #2020-03):
 
 ## pegar o IP do Client remoto, apartir de novo parâmetro RemoteIP para eventos de ServerContexts ou ServerEvents
 // objetivo  <br>
